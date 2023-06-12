@@ -1,0 +1,56 @@
+
+> ⚠　 現在この問題は検証中です。
+>
+> 　　　手順通りに勧めてもうまく動作しない可能性があります。
+
+## Docker Desktopのインストール
+[https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
+
+## Homebrewをインストール
+https://brew.sh/index_ja
+
+## Homebrewを利用してComposer、npm、nのインストール
+```sh
+brew install composer
+sudo mv composer.phar /usr/local/bin/composer
+
+brew install n
+sudo n latest
+
+これいるか検証中
+npm install -g npm
+```
+
+## リポジトリをクローンする
+任意のディレクトリで実行する
+```sh
+git clone https://github.com/SymbaX/symbax
+```
+
+## .envを作成する
+`.env.example`ファイルをコピーし名前を`.env`に変更する
+
+## Composer installする
+```sh
+composer install
+```
+
+## Laravel Sailをバックグラウンド起動する。
+```sh
+./vendor/bin/sail up -d
+```
+
+## Laravel Viteをインストール
+```sh
+npm install vite --save-dev
+```
+
+## Laravel Viteを起動する
+```sh
+sudo npm run build
+```
+
+## DBをマイグレーションする
+```sh
+./vendor/bin/sail artisan migrate
+```
