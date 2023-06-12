@@ -1,0 +1,88 @@
+
+> ⚠　 現在この問題は検証中です。
+>
+> 　　　手順通りに勧めてもうまく動作しない可能性があります。
+
+## Docker Desktopのインストール
+[https://www.docker.com/products/docker-desktop/](https://www.docker.com/products/docker-desktop/)
+
+## Ubuntuのインストール
+Microsoft Storeで「Ubuntu」と検索しインストール。
+![ubu](https://github.com/SymbaX/symbax/assets/33868170/1a1ae55a-9063-4ded-8aa9-7e169295fafd)
+
+・<br/>
+・<br/>
+・<br/>
+**Ubuntu terminalで以下のコマンドを実行**
+## php-curl、php-xmlのインストール
+```sh
+sudo apt-get install php-curl
+sudo apt-get install php-xml
+```
+
+## php.iniの編集
+TBD.
+
+## Composer、npm、nのインストール
+```sh
+apt install composer
+apt install npm
+
+sudo npm install -g n
+n latest
+hash -r
+```
+
+## プロジェクトを格納するディレクトリを作成する
+```sh
+cd /
+cd home/[USERNAME]/
+mkdir project
+cd project
+```
+エクスプローラー上だとここ
+![project](https://github.com/SymbaX/symbax/assets/33868170/1082c5f4-0eb2-4a29-afab-f4abb75da34e)
+
+## リポジトリをクローンする
+```sh
+git clone https://github.com/SymbaX/symbax
+cd symbax
+```
+
+## VSCodeでディレクトリを開く
+VSCodeの拡張機能「WSL」をインストール
+`Ctrl` + `Shift` + `p`でコマンドを表示、`wsl`と入力
+「WSLでフォルダを開く」を選択する
+
+## .envを作成する
+`.env.example`ファイルをコピーし名前を`.env`に変更する
+
+## Composer installする
+```sh
+composer install
+```
+
+## 権限を与える
+```sh
+chmod -R 777 .
+```
+
+## Laravel Sailをバックグラウンド起動する。
+```sh
+./vendor/bin/sail up -d
+```
+
+## Laravel Viteをインストール
+```sh
+npm install vite --save-dev
+```
+
+## Laravel Viteを起動する
+```sh
+npm run build
+```
+
+## DBをマイグレーションする
+```sh
+./vendor/bin/sail artisan migrate
+```
