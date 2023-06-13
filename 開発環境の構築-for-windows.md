@@ -21,7 +21,7 @@ sudo apt-get install php-xml
 ```
 
 ## php.iniの編集
-TBD.
+編集しなくても進めそう？
 
 ## Composer、npm、nのインストール
 ```sh
