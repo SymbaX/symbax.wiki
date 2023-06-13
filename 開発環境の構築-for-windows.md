@@ -25,8 +25,8 @@ TBD.
 
 ## Composer、npm、nのインストール
 ```sh
-apt install composer
-apt install npm
+sudo apt install composer
+sudo apt install npm
 
 sudo npm install -g n
 n latest
