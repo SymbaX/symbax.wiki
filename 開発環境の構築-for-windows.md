@@ -86,3 +86,8 @@ npm run build
 ```sh
 ./vendor/bin/sail artisan migrate
 ```
+
+## 初期データを反映する
+```sh
+./vendor/bin/sail artisan db:seed
+```
