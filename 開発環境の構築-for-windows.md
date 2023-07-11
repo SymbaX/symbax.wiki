@@ -91,3 +91,12 @@ npm run build
 ```sh
 ./vendor/bin/sail artisan db:seed
 ```
+
+## ダミーデータを追加する（任意）
+[Google Drive](https://drive.google.com/file/d/17ADJI5-8VirJjow-H6qBD4VQ3V-kFK_y/view?usp=drive_link)のダミーデータを
+解凍して`storage/app/public/events`に配置する。
+
+```sh
+./vendor/bin/sail php artisan db:seed --class UsersTableSeeder
+./vendor/bin/sail php artisan db:seed --class SampleEventsTableSeeder
+```
