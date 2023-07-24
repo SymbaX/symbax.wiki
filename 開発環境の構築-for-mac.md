@@ -50,6 +50,11 @@ npm install vite --save-dev
 sudo npm run build
 ```
 
+## シンボリックリンクを設定する
+```sh
+./vendor/bin/sail php artisan storage:link
+```
+
 ## DBをマイグレーションする
 ```sh
 ./vendor/bin/sail artisan migrate
