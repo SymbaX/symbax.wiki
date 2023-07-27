@@ -28,6 +28,7 @@ sudo npm run build
 ```sh
 ./vendor/bin/sail artisan db:seed
 ```
+※`database/seeders/DatabaseSeeder.php`に記載されているSeederが実行される
 
 ## 追加データを反映する
 ```sh
